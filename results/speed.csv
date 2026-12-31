@@ -1,0 +1,5 @@
+model,condition,video,fps_mean,fps_std,latency_mean_ms
+yolo26n,default,test.mp4,20.36,1.99,49.42
+yolo26s,default,test.mp4,10.92,0.16,91.58
+yolo26n,default,test.mp4,16.26,1.25,61.74
+yolo26s,default,test.mp4,8.09,0.11,123.57

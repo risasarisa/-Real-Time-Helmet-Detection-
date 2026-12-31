@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+runs/
+data/
+/*.pt
+result_*.mp4
